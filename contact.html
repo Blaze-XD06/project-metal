@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            margin: 0px;
+            font-family: ariial,roboto;
+        }
+
+        p {
+            margin: 0px;
+        }
+
+        .top-head {
+            display: flex;
+            justify-content: space-between;
+            background-color: #166534;
+            padding: 25px;
+            margin-bottom: 20px;
+            height: 25px;
+            width: auto;
+        }
+
+        .site-name {
+            color: white;
+            font-size: 25px;
+        }
+
+        .header-links {
+            display: flex;
+            justify-content: center;
+            color: white;
+            background-color: #166534;
+            border: solid 1px white;
+            border-radius: 5px;
+            height: 25px;
+            width: 80px;
+            padding-top: 3px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="top-head">
+        <div>
+            <p class="site-name">BuildRight</p> 
+        </div>
+        <div style="display: flex;">
+            <a href="https://maps.app.goo.gl/tMqyKPk3By3ejWq4A" class="header-links">Location</a>
+            <a href="index.html" class="header-links">Home</a>
+        </div>
+    </header>
+    <main>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location">
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+
+</body>
+</html>
