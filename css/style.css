@@ -1,0 +1,41 @@
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            margin: 0px;
+            font-family: ariial,roboto;
+        }
+
+        p {
+            margin: 0px;
+        }
+
+        .top-head {
+            display: flex;
+            justify-content: space-between;
+            height: 25px;
+            width: auto;
+            background-color: #166534;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .site-name {
+            color: white;
+            font-size: 25px;
+            text-decoration: none;
+        }
+
+        .header-links {
+            display: flex;
+            justify-content: center;
+            color: white;
+            background-color: #166534;
+            border: solid 1px white;
+            border-radius: 5px;
+            height: 25px;
+            width: 80px;
+            padding-top: 3px;
+            margin-left: 10px;
+            text-decoration: none;
+        }
