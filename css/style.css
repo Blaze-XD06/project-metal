@@ -3,7 +3,9 @@
             display: flex;
             flex-direction: column;
             margin: 0px;
-            font-family: ariial,roboto;
+            font-family: arial;
+            max-width: 1400px;
+            margin: 0 auto;
         }
 
         p {
