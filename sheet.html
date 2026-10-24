@@ -49,6 +49,10 @@
             color: white;
             margin-top: 100px;
         }
+
+        :hover.call {
+            cursor: pointer;
+        }
     </style>
 </head>
 <body>
@@ -72,14 +76,35 @@
         <div class="item-cost-box">
             <p class="price">R150</p>
             <p>Opened from 10AM to 6PM</p>
+            <p>Cart Quantity</p>
+            <p class="number">0</p>
+            <p class="total">Total: R0</p>
+            <button onclick="calc('plus',1)">+1</button>
+            <button onclick="calc('minus',1)">-1</button>
+            <button onclick="calc('minus',5)">-5</button>
+            <button onclick="calc('plus',5)">+5</button>
+            <button onclick="calc('reset',)">Reset</button>
+
             <button class="call">📞 Call to Order</button>
         </div>
     </main>
 
     <script>
-        function calc(item) {
-            
-        }
+        let quantity = 0;
+        const number = document.querySelector(".number")
+        let total = document.querySelector(".total")
+
+        function calc (div,numb) {
+            if (div === 'minus') {
+                quantity -= numb
+            } else if (div === 'plus') {
+                quantity += numb
+            } else if (div === 'reset') {
+                quantity = 0
+            };
+        number.innerHTML = quantity;
+        total.innerHTML = `Total: R${quantity * 150}`;
+        };
     </script>
 </body>
 </html>
