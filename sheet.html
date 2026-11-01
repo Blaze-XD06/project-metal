@@ -102,6 +102,9 @@
             } else if (div === 'reset') {
                 quantity = 0
             };
+
+        quantity = Math.max(0, quantity);
+
         number.innerHTML = quantity;
         total.innerHTML = `Total: R${quantity * 150}`;
         };
